@@ -51,5 +51,16 @@ These are the steps we take to make a GIF out of a sprite sheet:
 1. Edit the file.gif with gimp. Use gimp to change the delay of the last frame to 1500 milliseconds. Save the file as a GIF animation.
 1. Create a PNG from the GIF showing just frame 0 as file-closed.png.
 
+## 2023-11-12 - Updating this Wiki
 
+We are using images in the project's documents/images director  for this Wiki. To insert an image in the Wiki we add a line like the following:
+
+```[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/bomb.png]]```
+
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/bomb.png]]
+
+Because we use the `documents/images` directory only for this Wiki we created a special branch named 'wiki'. Any time you want to
+add an image to this Wiki you must first switch to the 'wiki' branch before committing and pushing to this repository.
+
+The 'wiki' branch is used only for changes regarding this Wiki.
 
