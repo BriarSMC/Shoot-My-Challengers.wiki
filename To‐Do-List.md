@@ -34,6 +34,6 @@
   - [ ] Level4
   - [ ] Level5
 * [ ] Add scripts
-  - [ ] Add Long Shield Refill Power-up to the game
+  - [x] Add Long Shield Refill Power-up to the game
   - [ ] Add ControlUI parent class for control UI Screens
   - [ ] Modify Control UI Screens to be children of parent class
