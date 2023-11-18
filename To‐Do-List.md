@@ -39,5 +39,5 @@
 * [ ] Add scripts
   - [x] Add Long Shield Refill Power-up to the game
   - [x] Add ControlUI parent class for control UI Screens
-  - [ ] Modify Control UI Screens to be children of parent class
+  - [x] Modify Control UI Screens to be children of parent class
 * [ ] - Add graphic for Credit Screen
