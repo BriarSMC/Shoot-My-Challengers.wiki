@@ -28,6 +28,8 @@
   - [x] Short shield refill
   - [x] Long Shield refill
 * [ ] - Add fonts to the GDD and GID
+
+# Godot Coding Actions
 * [ ] - Flesh out these scenes
   - [ ] Level1
   - [ ] Level2
