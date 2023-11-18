@@ -28,3 +28,4 @@
   - [x] Short shield refill
   - [x] Long Shield refill
 * [ ] - Add fonts to the GDD and GID
+* [ ] - Add Long Shield Refill Power-up to the game
