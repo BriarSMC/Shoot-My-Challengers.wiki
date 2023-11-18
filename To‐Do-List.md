@@ -29,6 +29,7 @@
   - [x] Long Shield refill
 * [ ] - Add fonts to the GDD and GID
 * [ ] - Flesh out these scenes
+  - [ ] Level1
   - [ ] Level2
   - [ ] Level3
   - [ ] Level4
