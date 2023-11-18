@@ -28,4 +28,12 @@
   - [x] Short shield refill
   - [x] Long Shield refill
 * [ ] - Add fonts to the GDD and GID
-* [ ] - Add Long Shield Refill Power-up to the game
+* [ ] - Flesh out these scenes
+  - [ ] Level2
+  - [ ] Level3
+  - [ ] Level4
+  - [ ] Level5
+* [ ] Add scripts
+  - [ ] Add Long Shield Refill Power-up to the game
+  - [ ] Add ControlUI parent class for control UI Screens
+  - [ ] Modify Control UI Screens to be children of parent class
