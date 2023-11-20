@@ -181,6 +181,9 @@ Then the UI's AnimationPlayer fades the top UI component.
 
 # Characters
 
+When SMC instantiates a character it is inactive (`active: bool = false`). Hero becomes active when the spawning sequence is finished.
+A Challenger becomes active when the Hero enters its Notice Area. 
+
 ## Scaling
 
 We don't want to scale the whole scene; just the graphic. So, the node containing the character's graphic __MUST BE NAMED__
