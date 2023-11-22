@@ -1204,8 +1204,8 @@ SMC sets the gem image randomly when it is instantiated.
   - Secondary weapon: 
     + Impact: *REtro Impact Metal 05.mp3*
     + Explosion: *Retro Weapon Bomb 06.mp3*
-  - Shield: 
-  - Empty: 
+  - Shield: *44823__timkahn__dronnee.mp3*
+  - Empty: *419023__jacco18__acess-denied-buzz-amplified.mp3*
   - Death: *572335_jarl_fenrir_dies-irae.mp3*
 * Vampire
   - Primary weapon: *268501_bernuy_vampire-bites.mp3*
