@@ -23,9 +23,9 @@
 - [ScratchIO](https://opengameart.org/users/scratchio)
 - [Chrisblue](https://opengameart.org/users/chrisblue)
 - [cemkalyoncu](https://opengameart.org/users/cemkalyoncu)
-- [rawdanitsu](https://opengameart.org/users/rawdanitsu)
 - [Nekith](https://opengameart.org/users/nekith)
 - [rubberduck](https://opengameart.org/users/rubberduck)
+- [bdragon1727](https://bdragon1727.itch.io/)
 - 
 ### Music
 - [MATRIXXX_](https://freesound.org/people/MATRIXXX_/)
@@ -42,6 +42,7 @@
 - [AntumDeluge](https://freesound.org/people/AntumDeluge/)
 - [Zulfish](https://freesound.org/people/Zulfish/)
 - [strangehorizon](https://freesound.org/people/strangehorizon/)
+- [scorpion67890](https://freesound.org/people/scropion67890)
 - [Za-Games](https://freesound.org/people/Za-Games/)
 - [EminYILDIRIM](https://freesound.org/people/EminYILDIRIM/)
 - [Sadiquecat](https://freesound.org/people/Sadiquecat/)
@@ -53,6 +54,9 @@
 - [LittleRobotSoundFactory](https://freesound.org/people/LittleRobotSoundFactory/)
 - [nioczkus](https://freesound.org/people/nioczkus/)
 - [Bratish](https://freesound.org/people/Bratish/)
-
+- [tim.kahn](https://freesound.org/people/tim.kahn/)
+- [Jacco18](https://freesound.org/people/Jacco18/)
+- [Ethraiel](https://freesound.org/people/Ethraiel/)
+- 
 ### Other Resources
 - [DevTeam.Space](https://devteam.space)
